@@ -168,6 +168,12 @@ The analytics pipeline exports the following datasets:
 
 These CSV files can be imported into Power BI Desktop to build interactive reports.
 
+## Live Application
+
+**Public Dashboard:** https://fleetsense-data-quality-monitoring.streamlit.app/
+
+**GitHub Repository:** https://github.com/ratikabansod-web/FleetSense-Data-Quality-Monitoring
+
 ## Individual Contribution
 
 I worked on the project implementation, including environment setup, data ingestion, data profiling, validation logic, quarantine handling, analytical exports, and dashboard development.
@@ -178,10 +184,10 @@ I worked on the project implementation, including environment setup, data ingest
 - Add scheduled pipeline execution.
 - Improve monitoring and alerting.
 - Integrate cloud storage.
-- Deploy the dashboard for public access.
+- Add advanced monitoring and cloud-based deployment enhancements.
 
 ---
 
 **Project:** FleetSense – Data Quality Monitoring and Analytics Platform  
 **Domain:** Data Engineering and Analytics  
-**Status:** In Progress
+**Status:** Deployed and publicly accessible

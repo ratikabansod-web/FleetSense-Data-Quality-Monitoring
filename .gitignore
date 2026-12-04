@@ -12,8 +12,12 @@ __pycache__/
 
 # Raw and processed datasets
 data/raw/*
+# Ignore generated data except files required by the dashboard
 data/processed/*
+!data/processed/validated_trips.parquet
+
 data/quarantine/*
+!data/quarantine/quarantined_trips.parquet
 
 # Power BI generated exports
 data/powerbi/*.csv

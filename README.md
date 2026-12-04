@@ -106,7 +106,7 @@ FleetSense/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ratikabansod-web/FleetSense-Data-Quality-Monitoring.git
 cd FleetSense
 ```
 
